@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#f6f0e4" />
+  <title>Flagship Salons &amp; Appointments — Nanda</title>
+  <meta name="description" content="Visit Nanda flagship salons in Dehradun, New York, Tokyo, and Mumbai. Reserve a private champagne high-jewellery fitting." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Noto+Serif+Devanagari:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,300..500;1,9..144,300..500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"><div class="scroll-progress__bar" id="scrollProgressBar"></div></div>
+  <div class="grain-overlay" aria-hidden="true"></div>
+  <div class="gold-particles" id="goldParticles" aria-hidden="true"></div>
+
+  <div class="announcement">
+    <div class="announcement__track">
+      <span>Dehradun · Old Dehradun · New York · Fifth Avenue · Tokyo · Ginza · Mumbai · Jio World</span>
+      <span class="dot" aria-hidden="true">✦</span>
+      <span>Private Suite Appointments Available Daily</span>
+      <span class="dot" aria-hidden="true">✦</span>
+      <span>Complimentary Champagne Hospitality</span>
+      <span class="dot" aria-hidden="true">✦</span>
+      <span>Dehradun · Old Dehradun · New York · Fifth Avenue · Tokyo · Ginza · Mumbai · Jio World</span>
+    </div>
+  </div>
+  <div class="aipan-ribbon" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <nav class="nav-left" aria-label="Primary navigation">
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+        <a href="collections.html" class="nav-link">Collections</a>
+        <a href="high-jewellery.html" class="nav-link">High Jewellery</a>
+        <a href="atelier.html" class="nav-link">Atelier</a>
+        <a href="salons.html" class="nav-link active" aria-current="page">Salons</a>
+      </nav>
+      <a href="index.html" class="brand-logo" aria-label="Nanda Home">
+        <span class="brand-logo__main bubble-mini">Nanda</span>
+        <span class="brand-logo__sub">Himalayas · Est. 1924</span>
+      </a>
+      <div class="nav-right">
+        <a href="collections.html" class="nav-link nav-link--desktop">Shop</a>
+        <button class="icon-btn" id="searchOpenBtn" aria-label="Search creations" title="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.8-3.8" stroke-linecap="round" /></svg></button>
+        <button class="icon-btn" id="wishlistOpenBtn" aria-label="Open wishlist" title="Wishlist"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 20.4s-7.2-4.6-9.2-8.7C1.4 8.7 3.1 5 6.8 5c2.2 0 3.7 1.3 5.2 3 1.5-1.7 3-3 5.2-3 3.7 0 5.4 3.7 4 6.7-2 4.1-9.2 8.7-9.2 8.7Z" stroke-linejoin="round" /></svg><span class="badge-count" id="wishlistCount">0</span></button>
+        <button class="icon-btn" id="bagOpenBtn" aria-label="Open shopping bag" title="Shopping Bag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 8h14l-1.2 12H6.2L5 8Z" stroke-linejoin="round" /><path d="M8.5 8V6a3.5 3.5 0 0 1 7 0v2" stroke-linecap="round" /></svg><span class="badge-count" id="bagCount">0</span></button>
+        <button class="btn-pill btn-pill--obsidian nav-cta" data-open-appointment="true">Private Salon</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <div class="mobile-nav__backdrop" data-close-mobile></div>
+    <div class="mobile-nav__panel">
+      <div class="mobile-nav__head"><span class="bubble-mini">Nanda</span><button class="close-btn" data-close-mobile aria-label="Close menu">&times;</button></div>
+      <div class="mobile-nav__links">
+        <a href="index.html" data-close-mobile>Maison Home</a>
+        <a href="collections.html" data-close-mobile>Collections &amp; Shop</a>
+        <a href="high-jewellery.html" data-close-mobile>High Jewellery</a>
+        <a href="atelier.html" data-close-mobile>The Atelier</a>
+        <a href="salons.html" data-close-mobile>Flagship Salons</a>
+      </div>
+      <div class="mobile-nav__footer">
+        <button class="btn-pill btn-pill--obsidian btn-block" data-open-appointment="true" data-close-mobile>Book Private Viewing</button>
+        <p class="eyebrow-sm">Dehradun · Uttarakhand</p>
+      </div>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- Flagship Salon Architecture Portal Zoom Reveal -->
+    <section class="guloband-portal-track" id="gulobandPortal" aria-label="Flagship Salons Reveal">
+      <div class="guloband-portal-sticky">
+        <div class="portal-reveal" id="portalReveal">
+          <span class="portal-corner portal-corner--tl" aria-hidden="true"></span>
+          <span class="portal-corner portal-corner--tr" aria-hidden="true"></span>
+          <span class="portal-corner portal-corner--bl" aria-hidden="true"></span>
+          <span class="portal-corner portal-corner--br" aria-hidden="true"></span>
+          <div class="portal-reveal__mandala" aria-hidden="true"></div>
+          <div class="portal-reveal__text">
+            <div class="portal-crest" aria-hidden="true">
+              <svg viewBox="0 0 80 20"><path d="M2 17 L18 8 L28 13 L40 3 L52 13 L62 8 L78 17"/><circle cx="40" cy="3" r="1.5" fill="currentColor" stroke="none"/></svg>
+            </div>
+            <p class="eyebrow">Private Hospitality · कुमाऊँ · दिल्ली</p>
+            <h2 class="bubble-3d bubble-obsidian portal-reveal__title">
+              Four <span class="bubble-gold">Sanctuaries</span>
+            </h2>
+            <p class="portal-reveal__sub">
+              Unhurried private suites in Dehradun, Almora, Shimla, and New Delhi crafted in limestone and brass.
+            </p>
+            <div class="portal-stats">
+              <div class="portal-stat"><strong>4</strong><span>Cities</span></div>
+              <div class="portal-stat"><strong>VIP</strong><span>Suites</span></div>
+              <div class="portal-stat"><strong>Daily</strong><span>Viewings</span></div>
+            </div>
+            <div class="portal-actions">
+              <a href="#salons" class="btn-pill btn-pill--obsidian" data-scroll-target="#salons">Choose Salon ↓</a>
+              <a href="#reserve" class="btn-pill portal-btn-ghost" data-scroll-target="#reserve">Reserve Suite</a>
+            </div>
+          </div>
+          <figure class="portal-reveal__visual">
+            <img src="images/collection-earrings.jpg" alt="Kumaoni 22k gold chandelier Jhumka earrings with black onyx drops" loading="lazy" />
+            <figcaption class="portal-reveal__caption">Kumaoni Jhumka Drops · Heirloom</figcaption>
+          </figure>
+        </div>
+        <div class="portal-stage" id="portalStage">
+          <div class="portal-frame" id="portalFrame">
+            <img src="images/boutique-flagship.jpg" alt="Nanda flagship Himalayan jewellery salon with cream travertine walls and herringbone marble floor" class="portal-img" style="object-position: 50% 50%;" decoding="async" />
+            <div class="portal-vignette" aria-hidden="true"></div>
+          </div>
+        </div>
+        <div class="portal-copy" id="portalCopy">
+          <nav class="breadcrumb breadcrumb--light" aria-label="Breadcrumb"><a href="index.html">Maison</a><span>/</span><span>Salons</span></nav>
+          <h1 class="portal-title bubble-3d bubble-cream">Global <span class="bubble-gold">Salons</span></h1>
+          <p class="portal-hint">Scroll to enter our private suites</p>
+          <span class="portal-arrow" aria-hidden="true">↓</span>
+        </div>
+        <div class="portal-bar" aria-hidden="true"><div class="portal-bar__fill" id="portalBarFill"></div></div>
+        <a href="#salons" class="portal-skip" data-scroll-target="#salons">Skip ↓</a>
+      </div>
+    </section>
+
+    <section class="section salons" id="salons">
+      <div class="container">
+        <div class="salon-showcase reveal-3d">
+          <figure class="salon-visual">
+            <img src="images/boutique-flagship.jpg" alt="Nanda flagship Himalayan salon with cream travertine arches and black-and-cream herringbone marble floor" loading="lazy" />
+          </figure>
+          <div class="salon-panel">
+            <p class="eyebrow">Private Hospitality</p>
+            <h2 class="bubble-3d bubble-obsidian salon-title">Visit Our <span class="bubble-gold">Salons</span></h2>
+            <p class="salon-desc">Experience private high jewellery fittings over champagne in cream limestone suites designed for serene discovery.</p>
+            <div class="salon-tabs" id="salonTabs" role="tablist">
+              <button class="salon-tab active" data-salon="dehradun" role="tab">Dehradun</button>
+              <button class="salon-tab" data-salon="almora" role="tab">Almora</button>
+              <button class="salon-tab" data-salon="shimla" role="tab">Shimla</button>
+              <button class="salon-tab" data-salon="delhi" role="tab">New Delhi</button>
+            </div>
+            <div class="salon-details" id="salonDetails">
+              <strong id="salonName">Rajpur Road, Dehradun</strong>
+              <p id="salonAddress">48 Rajpur Road, Jakhan, Dehradun 248001, Uttarakhand</p>
+              <p id="salonHours" class="eyebrow-sm">Mon – Sun · 10:30 – 20:00 · +91 135 555 0124</p>
+            </div>
+            <a href="#reserve" class="btn-pill btn-pill--obsidian">Reserve Suite Below ↓</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="reserve">
+      <div class="container">
+        <div class="inline-appt-card reveal-3d">
+          <div id="inlineApptWrap">
+            <p class="eyebrow">By Invitation</p>
+            <h2 class="bubble-3d bubble-obsidian appt-title">Reserve a <span class="bubble-gold">Private Suite</span></h2>
+            <p class="appt-sub">Select your preferred boutique and date. A dedicated Maison ambassador will prepare your chosen pieces ahead of arrival.</p>
+            <form id="inlineAppointmentForm" class="appt-form">
+              <div class="form-row">
+                <label><span>Full Name</span><input type="text" id="inlineApptName" required placeholder="Kavita Joshi" /></label>
+                <label><span>Email Address</span><input type="email" id="inlineApptEmail" required placeholder="kavita@domain.com" /></label>
+              </div>
+              <div class="form-row">
+                <label><span>Flagship Salon</span><select id="inlineApptSalon"><option value="Dehradun — Rajpur Road">Dehradun — Rajpur Road</option><option value="Almora — Mall Road">Almora — Mall Road</option><option value="Shimla — The Ridge">Shimla — The Ridge</option><option value="New Delhi — The Chanakya">New Delhi — The Chanakya</option></select></label>
+                <label><span>Preferred Date</span><input type="date" id="inlineApptDate" required /></label>
+              </div>
+              <label><span>Creation of Interest (Optional)</span><input type="text" id="inlineApptNote" placeholder="e.g. Mussoorie Ridge Timepiece, Surya Aipan Brooch" /></label>
+              <button type="submit" class="btn-pill btn-pill--obsidian btn-block">Confirm Invitation Request</button>
+              <p class="demo-inline-note">Frontend preview only — confirmation is simulated locally.</p>
+            </form>
+          </div>
+          <div id="inlineApptConfirm" class="appt-confirm" hidden></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><span class="bubble-mini bubble-gold">Nanda</span><p>Sculptural Himalayan Pahadi haute joaillerie crafted exclusively in 22k yellow gold, black onyx, and ethically sourced diamonds.</p><p class="demo-note">Frontend showcase demo · No live payments or backend processing.</p></div>
+        <div><h4>Maison</h4><ul><li><a href="atelier.html">Savoir-Faire</a></li><li><a href="atelier.html#heritage">Heritage 1924</a></li><li><a href="salons.html">Flagship Salons</a></li><li><a href="high-jewellery.html">High Jewellery</a></li></ul></div>
+        <div><h4>Collections</h4><ul><li><a href="collections.html?category=Rings">Rings</a></li><li><a href="collections.html?category=Necklaces">Necklaces</a></li><li><a href="collections.html?category=Bracelets">Bracelets</a></li><li><a href="collections.html?category=Timepieces">Timepieces</a></li></ul></div>
+        <div><h4>Client Care</h4><ul><li><button class="footer-link-btn" data-open-appointment="true">Book Appointment</button></li><li><a href="salons.html">Complimentary Cleaning</a></li><li><a href="collections.html">Sizing &amp; Engraving</a></li><li><a href="collections.html">Insured Delivery</a></li></ul></div>
+      </div>
+      <div class="footer-wordmark" aria-hidden="true"><span class="bubble-3d bubble-gold">Nanda</span></div>
+      <div class="footer-bottom"><span>© 2026 Nanda Himalayas. All rights reserved.</span><span>Cream · Slate Black · 22k Gold</span></div>
+    </div>
+  </footer>
+
+  <!-- Shared Overlays & Drawers -->
+  <div class="overlay" id="searchOverlay" aria-hidden="true" role="dialog" aria-label="Search Nanda"><div class="overlay__backdrop" data-close-overlay="searchOverlay"></div><div class="search-modal"><div class="search-modal__bar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.8-3.8" stroke-linecap="round" /></svg><input type="search" id="searchInput" placeholder="Search rings, onyx, collars, timepieces..." autocomplete="off" /><button class="close-btn" data-close-overlay="searchOverlay" aria-label="Close search">&times;</button></div><div class="search-results" id="searchResults"></div></div></div>
+  <div class="overlay" id="quickViewOverlay" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Creation details"><div class="overlay__backdrop" data-close-overlay="quickViewOverlay"></div><div class="qv-modal" id="quickViewContent"></div></div>
+  <aside class="drawer" id="wishlistDrawer" aria-hidden="true" aria-label="Saved wishlist"><div class="drawer__backdrop" data-close-drawer="wishlistDrawer"></div><div class="drawer__panel"><div class="drawer__head"><div><span class="eyebrow-sm">Saved Pieces</span><h3 class="bubble-card-title">Wishlist</h3></div><button class="close-btn" data-close-drawer="wishlistDrawer" aria-label="Close wishlist">&times;</button></div><div class="drawer__body" id="wishlistBody"></div></div></aside>
+  <aside class="drawer" id="bagDrawer" aria-hidden="true" aria-label="Shopping bag"><div class="drawer__backdrop" data-close-drawer="bagDrawer"></div><div class="drawer__panel"><div class="drawer__head"><div><span class="eyebrow-sm">Your Selection</span><h3 class="bubble-card-title">Shopping Bag</h3></div><button class="close-btn" data-close-drawer="bagDrawer" aria-label="Close shopping bag">&times;</button></div><div class="drawer__body" id="bagBody"></div><div class="drawer__foot" id="bagFoot"></div></div></aside>
+  <div class="overlay" id="appointmentOverlay" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Book a private salon viewing"><div class="overlay__backdrop" data-close-overlay="appointmentOverlay"></div><div class="appt-modal"><button class="close-btn modal-close-abs" data-close-overlay="appointmentOverlay" aria-label="Close appointment form">&times;</button><div id="appointmentFormWrap"><p class="eyebrow">Private Hospitality</p><h3 class="bubble-3d bubble-obsidian appt-title">Salon <span class="bubble-gold">Appointment</span></h3><p class="appt-sub">Reserve a confidential one-to-one presentation with a Nanda ambassador.</p><form id="appointmentForm" class="appt-form"><div class="form-row"><label><span>Full Name</span><input type="text" id="apptName" required placeholder="Kavita Joshi" /></label><label><span>Email Address</span><input type="email" id="apptEmail" required placeholder="kavita@domain.com" /></label></div><div class="form-row"><label><span>Flagship Salon</span><select id="apptSalon"><option value="Dehradun — Rajpur Road">Dehradun — Rajpur Road</option><option value="Almora — Mall Road">Almora — Mall Road</option><option value="Shimla — The Ridge">Shimla — The Ridge</option><option value="New Delhi — The Chanakya">New Delhi — The Chanakya</option></select></label><label><span>Preferred Date</span><input type="date" id="apptDate" required /></label></div><label><span>Creation of Interest (Optional)</span><input type="text" id="apptNote" placeholder="e.g. Nanda Chandrakala Haar, Dome Solitaire Ring" /></label><button type="submit" class="btn-pill btn-pill--obsidian btn-block">Confirm Invitation Request</button><p class="demo-inline-note">Frontend preview only — confirmation is simulated locally.</p></form></div><div id="appointmentConfirmation" class="appt-confirm" hidden></div></div></div>
+
+  <button class="back-to-top" id="backToTopBtn" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 19V5m0 0-6 6m6-6 6 6" stroke-linecap="round" stroke-linejoin="round" /></svg></button>
+
+  <nav class="mobile-dock" aria-label="Mobile quick navigation">
+    <a href="index.html" class="mobile-dock__item" data-dock-page="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 11.2 12 4l8 7.2V20a1 1 0 0 1-1 1h-4.5v-5.5h-5V21H5a1 1 0 0 1-1-1v-8.8Z" stroke-linejoin="round" /></svg><span>Maison</span></a>
+    <a href="high-jewellery.html" class="mobile-dock__item" data-dock-page="high-jewellery.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5" /><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5" /><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5" /><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5" /></svg><span>Icons</span></a>
+    <a href="collections.html" class="mobile-dock__item" data-dock-page="collections.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 7h12l-1.5 12h-9L6 7Z" stroke-linejoin="round" /><path d="M9.5 7V5.5a2.5 2.5 0 0 1 5 0V7" stroke-linecap="round" /></svg><span>Shop</span></a>
+    <button class="mobile-dock__item" id="dockSearchBtn" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="6.5" /><path d="m19.5 19.5-3.8-3.8" stroke-linecap="round" /></svg><span>Search</span></button>
+    <button class="mobile-dock__item mobile-dock__bag" id="dockBagBtn" aria-label="Shopping Bag"><span class="mobile-dock__icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l-1.2 12H6.2L5 8Z" stroke-linejoin="round" /><path d="M8.5 8V6a3.5 3.5 0 0 1 7 0v2" stroke-linecap="round" /></svg><span class="badge-count" id="dockBagCount">0</span></span><span>Bag</span></button>
+  </nav>
+  <div class="toast-stack" id="toastStack" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

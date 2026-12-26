@@ -1,0 +1,986 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#f6f0e4" />
+  <title>Nanda — Haute Joaillerie · Dehradun</title>
+  <meta
+    name="description"
+    content="Nanda — Sculptural Himalayan Pahadi haute joaillerie crafted in 22k yellow gold, black onyx, and pavé diamonds. Explore iconic collections, high jewellery, and private salons."
+  />
+
+  <!-- Fonts: Caprasimo (sculptural luxury bubble display), Fraunces (soft editorial italic), Plus Jakarta Sans (clean luxury UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Noto+Serif+Devanagari:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,300..500;1,9..144,300..500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Gold Thread -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress__bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- Subtle Grain Texture Overlay -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Ambient 3D Floating Gold Dust Particles -->
+  <div class="gold-particles" id="goldParticles" aria-hidden="true"></div>
+
+  <!-- Announcement Ribbon -->
+  <div class="announcement">
+    <div class="announcement__track">
+      <span>Complimentary Insured White-Glove Delivery Worldwide</span>
+      <span class="dot" aria-hidden="true">✦</span>
+      <span>Private Salon Appointments Now Open — Dehradun · Almora · Shimla · New Delhi</span>
+      <span class="dot" aria-hidden="true">✦</span>
+      <span>Signature Obsidian &amp; Gold Ribbon Gift Packaging Included</span>
+      <span class="dot" aria-hidden="true">✦</span>
+      <span>Complimentary Insured White-Glove Delivery Worldwide</span>
+    </div>
+  </div>
+  <div class="aipan-ribbon" aria-hidden="true"></div>
+
+  <!-- Primary Sticky Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <nav class="nav-left" aria-label="Primary navigation">
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+        <a href="collections.html" class="nav-link">Collections</a>
+        <a href="high-jewellery.html" class="nav-link">High Jewellery</a>
+        <a href="atelier.html" class="nav-link">Atelier</a>
+        <a href="salons.html" class="nav-link">Salons</a>
+      </nav>
+
+      <a href="index.html" class="brand-logo" aria-label="Nanda Home">
+        <span class="brand-logo__main bubble-mini">Nanda</span>
+        <span class="brand-logo__sub">Himalayas · Est. 1924</span>
+      </a>
+
+      <div class="nav-right">
+        <a href="collections.html" class="nav-link nav-link--desktop">Shop</a>
+
+        <button class="icon-btn" id="searchOpenBtn" aria-label="Search creations" title="Search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="11" cy="11" r="7" />
+            <path d="m20 20-3.8-3.8" stroke-linecap="round" />
+          </svg>
+        </button>
+
+        <button class="icon-btn" id="wishlistOpenBtn" aria-label="Open wishlist" title="Wishlist">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path
+              d="M12 20.4s-7.2-4.6-9.2-8.7C1.4 8.7 3.1 5 6.8 5c2.2 0 3.7 1.3 5.2 3 1.5-1.7 3-3 5.2-3 3.7 0 5.4 3.7 4 6.7-2 4.1-9.2 8.7-9.2 8.7Z"
+              stroke-linejoin="round"
+            />
+          </svg>
+          <span class="badge-count" id="wishlistCount">0</span>
+        </button>
+
+        <button class="icon-btn" id="bagOpenBtn" aria-label="Open shopping bag" title="Shopping Bag">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M5 8h14l-1.2 12H6.2L5 8Z" stroke-linejoin="round" />
+            <path d="M8.5 8V6a3.5 3.5 0 0 1 7 0v2" stroke-linecap="round" />
+          </svg>
+          <span class="badge-count" id="bagCount">0</span>
+        </button>
+
+        <button class="btn-pill btn-pill--obsidian nav-cta" data-open-appointment="true">
+          Private Salon
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <div class="mobile-nav__backdrop" data-close-mobile></div>
+    <div class="mobile-nav__panel">
+      <div class="mobile-nav__head">
+        <span class="bubble-mini">Nanda</span>
+        <button class="close-btn" data-close-mobile aria-label="Close menu">&times;</button>
+      </div>
+      <div class="mobile-nav__links">
+        <a href="index.html" data-close-mobile>Maison Home</a>
+        <a href="collections.html" data-close-mobile>Collections &amp; Shop</a>
+        <a href="high-jewellery.html" data-close-mobile>High Jewellery</a>
+        <a href="atelier.html" data-close-mobile>The Atelier</a>
+        <a href="salons.html" data-close-mobile>Flagship Salons</a>
+      </div>
+      <div class="mobile-nav__footer">
+        <button class="btn-pill btn-pill--obsidian btn-block" data-open-appointment="true" data-close-mobile>
+          Book Private Viewing
+        </button>
+        <p class="eyebrow-sm">Dehradun · Uttarakhand</p>
+      </div>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- Jewellery Shop Portal Zoom Reveal — zooms through flagship salon into Nanda -->
+    <section class="guloband-portal-track" id="gulobandPortal" aria-label="Enter Nanda Flagship Jewellery Shop">
+      <div class="guloband-portal-sticky">
+        <div class="portal-reveal" id="portalReveal">
+          <span class="portal-corner portal-corner--tl" aria-hidden="true"></span>
+          <span class="portal-corner portal-corner--tr" aria-hidden="true"></span>
+          <span class="portal-corner portal-corner--bl" aria-hidden="true"></span>
+          <span class="portal-corner portal-corner--br" aria-hidden="true"></span>
+          <div class="portal-reveal__mandala" aria-hidden="true"></div>
+          <div class="portal-reveal__text">
+            <div class="portal-crest" aria-hidden="true">
+              <svg viewBox="0 0 80 20"><path d="M2 17 L18 8 L28 13 L40 3 L52 13 L62 8 L78 17"/><circle cx="40" cy="3" r="1.5" fill="currentColor" stroke="none"/></svg>
+            </div>
+            <p class="eyebrow">कुमाऊँ · गढ़वाल · Est. 1924</p>
+            <h2 class="bubble-3d bubble-obsidian portal-reveal__title">
+              Welcome To <span class="bubble-gold">Nanda</span>
+            </h2>
+            <p class="portal-reveal__sub">
+              Heirloom 22k gold Kumaoni &amp; Garhwali haute joaillerie, forged in Dehradun for generations.
+            </p>
+            <div class="portal-stats">
+              <div class="portal-stat"><strong>1924</strong><span>Est. Year</span></div>
+              <div class="portal-stat"><strong>22k</strong><span>Hallmarked</span></div>
+              <div class="portal-stat"><strong>4</strong><span>Salons</span></div>
+            </div>
+            <div class="portal-actions">
+              <a href="#hero" class="btn-pill btn-pill--obsidian" data-scroll-target="#hero">Step Inside ↓</a>
+              <button class="btn-pill portal-btn-ghost" data-open-appointment="true">Private Viewing</button>
+            </div>
+          </div>
+          <figure class="portal-reveal__visual">
+            <img src="images/pahadi-hero-haar.jpg" alt="Nanda Chandrakala 22k gold Garhwali bridal collar" loading="lazy" />
+            <figcaption class="portal-reveal__caption">Chandrakala Haar · 22k Gold</figcaption>
+          </figure>
+        </div>
+
+        <div class="portal-stage" id="portalStage">
+          <div class="portal-frame" id="portalFrame">
+            <img
+              src="images/boutique-flagship.jpg"
+              alt="Inside the sunlit Nanda luxury jewellery shop with arched brass vitrines, cream limestone walls, and black-and-cream herringbone marble floor"
+              class="portal-img"
+              style="object-position: 50% 50%;"
+              decoding="async"
+            />
+            <div class="portal-vignette" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <div class="portal-copy" id="portalCopy">
+          <p class="hero__eyebrow" style="color: var(--gold-200); margin-bottom: 10px;">
+            <span class="gold-line"></span>
+            Kumaoni &amp; Garhwali Maison · कुमाऊँ
+            <span class="gold-line"></span>
+          </p>
+          <h1 class="portal-title bubble-3d bubble-cream">
+            Enter <span class="bubble-gold">Nanda</span>
+          </h1>
+          <p class="portal-hint">Scroll to step inside the salon</p>
+          <span class="portal-arrow" aria-hidden="true">↓</span>
+        </div>
+
+        <div class="portal-bar" aria-hidden="true">
+          <div class="portal-bar__fill" id="portalBarFill"></div>
+        </div>
+        <a href="#hero" class="portal-skip" data-scroll-target="#hero">Skip ↓</a>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         HERO SECTION — 3D Sculptural Bubble Typography & Parallax
+         ========================================================= -->
+    <section class="hero" id="hero">
+      <div class="hero__scene" id="heroScene">
+        <!-- Ambient Radial Gold Halo & Faint Rotating Kumaoni Aipan Mandala -->
+        <div class="hero__halo" aria-hidden="true"></div>
+        <div class="aipan-mandala" aria-hidden="true"></div>
+
+        <!-- Architectural Framed Hero Visual -->
+        <div class="hero__arch-wrap" id="heroArch">
+          <div class="hero__arch-rim"></div>
+          <figure class="hero__media">
+            <img
+              src="images/pahadi-hero-haar.jpg"
+              alt="Nanda Chandrakala Garhwali Pahadi 22k gold bridal collar with embossed lotus domes and diamonds on cream limestone"
+              class="hero__img"
+            />
+            <div class="hero__media-glare" aria-hidden="true"></div>
+          </figure>
+        </div>
+
+        <!-- Sculptural 3D Bubble Typography Overlay -->
+        <div class="hero__copy" id="heroCopy">
+          <div class="himalaya-crest" aria-hidden="true">
+            <svg viewBox="0 0 80 20">
+              <path d="M2 17 L18 8 L28 13 L40 3 L52 13 L62 8 L78 17" />
+              <circle cx="40" cy="3" r="1.4" fill="currentColor" stroke="none" />
+            </svg>
+          </div>
+          <p class="hero__eyebrow">
+            <span class="gold-line"></span>
+            Kumaoni &amp; Garhwali Couture · कुमाऊँ · गढ़वाल
+            <span class="gold-line"></span>
+          </p>
+
+          <h1 class="hero__title" aria-label="Nanda Pahadi">
+            <span class="bubble-3d bubble-gold hero__word" data-depth="1.3">Nanda</span>
+            <span class="bubble-3d bubble-obsidian hero__word hero__word--offset" data-depth="0.9">Shikhar</span>
+          </h1>
+
+          <p class="hero__subtitle">
+            Heirloom Garhwali &amp; Kumaoni silhouettes sculpted in 22k gold, slate-black onyx, and diamonds — inspired by sunlit Himalayan peaks.
+          </p>
+
+          <div class="hero__actions">
+            <a href="collections.html" class="btn-pill btn-pill--obsidian">
+              Explore Creations
+              <span aria-hidden="true">→</span>
+            </a>
+            <button class="btn-pill btn-pill--gold-outline" data-open-appointment="true">
+              Book Private Viewing
+            </button>
+          </div>
+        </div>
+
+        <!-- Floating 3D Product Plaque -->
+        <div class="hero__plaque" id="heroPlaque">
+          <span class="eyebrow-sm">Piece No. 01</span>
+          <strong class="hero__plaque-title">Nanda Chandrakala Haar</strong>
+          <span class="hero__plaque-meta">22k Gold · Lotus Domes · Diamonds</span>
+          <button class="link-underline" data-quick-view="collar-grand-soleil">Discover Piece →</button>
+        </div>
+
+        <!-- Scroll Cue -->
+        <a href="#collections" class="scroll-cue" aria-label="Scroll to collections">
+          <span class="scroll-cue__label">Scroll to Discover</span>
+          <span class="scroll-cue__line"></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3D TILTED GOLD MARQUEE BAND
+         ========================================================= -->
+    <section class="marquee-band" aria-hidden="true">
+      <div class="marquee-band__inner">
+        <div class="marquee-track">
+          <span class="bubble-marquee">Haute Joaillerie</span>
+          <span class="marquee-star">✦</span>
+          <span class="bubble-marquee bubble-marquee--gold">22k yellow gold</span>
+          <span class="marquee-star">✦</span>
+          <span class="bubble-marquee">Aipan Gold</span>
+          <span class="marquee-star">✦</span>
+          <span class="bubble-marquee bubble-marquee--gold">Tehri Guloband</span>
+          <span class="marquee-star">✦</span>
+          <span class="bubble-marquee">Devbhoomi · 1924</span>
+          <span class="marquee-star">✦</span>
+          <span class="bubble-marquee bubble-marquee--gold">Pahunchi &amp; Haar</span>
+          <span class="marquee-star">✦</span>
+          <!-- Duplicate for seamless loop -->
+          <span class="bubble-marquee">Haute Joaillerie</span>
+          <span class="marquee-star">✦</span>
+          <span class="bubble-marquee bubble-marquee--gold">22k yellow gold</span>
+          <span class="marquee-star">✦</span>
+          <span class="bubble-marquee">Aipan Gold</span>
+          <span class="marquee-star">✦</span>
+          <span class="bubble-marquee bubble-marquee--gold">Tehri Guloband</span>
+          <span class="marquee-star">✦</span>
+          <span class="bubble-marquee">Devbhoomi · 1924</span>
+          <span class="marquee-star">✦</span>
+          <span class="bubble-marquee bubble-marquee--gold">Pahunchi &amp; Haar</span>
+          <span class="marquee-star">✦</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         ICONIC COLLECTIONS — Pinned Sticky 3D Center-Out Deck
+         ========================================================= -->
+    <section class="collections-track" id="collections">
+      <div class="collections-sticky" id="collectionsSticky">
+        <div class="container">
+          <div class="section-head collections-head reveal-3d">
+            <p class="eyebrow">Signature Houses</p>
+            <h2 class="section-title bubble-3d bubble-obsidian" data-scroll-bubble>
+              Iconic<br /><span class="bubble-gold">Collections</span>
+            </h2>
+            <p class="section-desc">
+              Five timeless pillars defining the Nanda silhouette. Keep scrolling to unfold each creation.
+            </p>
+            <div class="collections-progress" aria-hidden="true">
+              <div class="collections-progress__fill" id="collectionsProgressFill"></div>
+            </div>
+          </div>
+
+          <div class="collections-grid" id="collectionsGrid">
+          <article class="col-card tilt-card" data-category-jump="Rings">
+            <div class="col-card__media">
+              <img src="images/collection-rings.jpg" alt="22k Gold diamond pavé and black onyx signet rings" loading="lazy" />
+              <div class="col-card__sheen"></div>
+            </div>
+            <div class="col-card__meta">
+              <span class="eyebrow-sm">01 · Signet &amp; Pavé</span>
+              <h3 class="bubble-card-title">Angoothi</h3>
+              <span class="col-card__action">Explore ↗</span>
+            </div>
+          </article>
+
+          <article class="col-card tilt-card" data-category-jump="Necklaces">
+            <div class="col-card__media">
+              <img src="images/collection-necklaces.jpg" alt="Emerald cut diamond pendant necklace on gold chain with black onyx beads" loading="lazy" />
+              <div class="col-card__sheen"></div>
+            </div>
+            <div class="col-card__meta">
+              <span class="eyebrow-sm">02 · Collars &amp; Pendants</span>
+              <h3 class="bubble-card-title">Guloband</h3>
+              <span class="col-card__action">Explore ↗</span>
+            </div>
+          </article>
+
+          <article class="col-card tilt-card" data-category-jump="Bracelets">
+            <div class="col-card__media">
+              <img src="images/collection-bracelets.jpg" alt="Brushed 22k Gold diamond bangle and black onyx inlay cuff bracelet" loading="lazy" />
+              <div class="col-card__sheen"></div>
+            </div>
+            <div class="col-card__meta">
+              <span class="eyebrow-sm">03 · Bangles &amp; Cuffs</span>
+              <h3 class="bubble-card-title">Pahunchi</h3>
+              <span class="col-card__action">Explore ↗</span>
+            </div>
+          </article>
+
+          <article class="col-card tilt-card" data-category-jump="Earrings">
+            <div class="col-card__media">
+              <img src="images/collection-earrings.jpg" alt="Chandelier diamond drop earrings with teardrop black onyx" loading="lazy" />
+              <div class="col-card__sheen"></div>
+            </div>
+            <div class="col-card__meta">
+              <span class="eyebrow-sm">04 · Chandelier Drops</span>
+              <h3 class="bubble-card-title">Jhumkas</h3>
+              <span class="col-card__action">Explore ↗</span>
+            </div>
+          </article>
+
+          <article class="col-card tilt-card" data-category-jump="Timepieces">
+            <div class="col-card__media">
+              <img src="images/collection-timepieces.jpg" alt="Rectangular 22k Gold dress watch with black alligator strap and guilloché dial" loading="lazy" />
+              <div class="col-card__sheen"></div>
+            </div>
+            <div class="col-card__meta">
+              <span class="eyebrow-sm">05 · Fine Horology</span>
+              <h3 class="bubble-card-title">Timepieces</h3>
+              <span class="col-card__action">Explore ↗</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Mobile carousel swipe progress indicator -->
+        <div class="mobile-swipe-hint" aria-hidden="true">
+          <div class="swipe-track">
+            <div class="swipe-track__fill" id="collectionsSwipeFill"></div>
+          </div>
+          <span>Swipe 5 Icons →</span>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         STICKY 3D SCROLL-DRIVEN SHOWCASE ("Anatomy of Radiance")
+         ========================================================= -->
+    <section class="radiance-track" id="radiance">
+      <div class="radiance-sticky" id="radianceSticky">
+        <div class="radiance-bg-word" id="radianceBgWord" aria-hidden="true">
+          <span class="bubble-3d bubble-cream-outline" id="radianceWordText">Sculpted</span>
+        </div>
+
+        <div class="radiance-stage">
+          <!-- Left narrative panel -->
+          <div class="radiance-copy">
+            <div class="radiance-chapter-pill">
+              <span id="radianceChapterNum">01</span>
+              <span class="sep">/</span>
+              <span>03</span>
+              <span class="chapter-tag" id="radianceChapterTag">Form &amp; Volume</span>
+            </div>
+
+            <h2 class="bubble-3d bubble-obsidian radiance-heading" id="radianceHeading">
+              Bubble<br /><span class="bubble-gold">Brilliance</span>
+            </h2>
+
+            <p class="radiance-body" id="radianceBody">
+              Every Nanda contour is softly inflated by hand in lost-wax molds — creating lush, pillowed golden silhouettes that hold liquid reflections from dawn to midnight.
+            </p>
+
+            <div class="radiance-progress">
+              <div class="radiance-progress__fill" id="radianceProgressFill"></div>
+            </div>
+
+            <div class="radiance-dots">
+              <button class="r-dot active" data-chapter="0" aria-label="Chapter 1: Form and Volume"></button>
+              <button class="r-dot" data-chapter="1" aria-label="Chapter 2: Noir Contrast"></button>
+              <button class="r-dot" data-chapter="2" aria-label="Chapter 3: Eternal Fire"></button>
+            </div>
+          </div>
+
+          <!-- Center / Right 3D Floating Orbital Gallery -->
+          <div class="radiance-orbit" id="radianceOrbit">
+            <figure class="orbit-plate orbit-plate--1" id="orbitPlate1">
+              <img src="images/collection-bracelets.jpg" alt="Sculptural 22k Gold bangles with diamond pavé and black onyx inlay" loading="lazy" />
+              <figcaption>I. Noir &amp; Gold Cuffs</figcaption>
+            </figure>
+
+            <figure class="orbit-plate orbit-plate--2" id="orbitPlate2">
+              <img src="images/product-solitaire.jpg" alt="Sculptural 22k yellow gold dome solitaire ring with emerald-cut diamond" loading="lazy" />
+              <figcaption>II. Nanda Dome Solitaire</figcaption>
+            </figure>
+
+            <figure class="orbit-plate orbit-plate--3" id="orbitPlate3">
+              <img src="images/product-brooch.jpg" alt="Sunburst 22k yellow gold brooch with black onyx rays and pavé diamonds" loading="lazy" />
+              <figcaption>III. Soleil Onyx Brooch</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         KUMAONI HERITAGE CRAFT GLOSSARY — Interactive 4-Card Strip
+         ========================================================= -->
+    <section class="kumaon-story" aria-label="Kumaoni heritage motifs">
+      <div class="container">
+        <div class="kumaon-grid">
+          <a href="collections.html?category=Brooches" class="kumaon-card reveal-3d">
+            <span class="kumaon-card__hindi">ऐपण · Aipan</span>
+            <h3>Sacred Geometry</h3>
+            <p>Inspired by Almora’s ochre-and-rice-paste doorway mandalas reimagined in 22k gold &amp; slate onyx.</p>
+            <span class="kumaon-card__link">View Aipan Pieces →</span>
+          </a>
+          <a href="collections.html?category=Necklaces" class="kumaon-card reveal-3d">
+            <span class="kumaon-card__hindi">गुलोबंद · Guloband</span>
+            <h3>Regal Collar</h3>
+            <p>Embossed golden squares symbolizing Kumaoni bridal grace, paired with sleek obsidian silk contrast.</p>
+            <span class="kumaon-card__link">Explore Collars →</span>
+          </a>
+          <a href="collections.html?category=Bracelets" class="kumaon-card reveal-3d">
+            <span class="kumaon-card__hindi">पहुँची · Pahunchi</span>
+            <h3>Heirloom Bangle</h3>
+            <p>Sculpted golden domes recalling generations of Uttarakhand brides, finished with flush white diamonds.</p>
+            <span class="kumaon-card__link">Discover Pahunchi →</span>
+          </a>
+          <a href="collections.html?category=Earrings" class="kumaon-card reveal-3d">
+            <span class="kumaon-card__hindi">झुमका · Karnphool</span>
+            <h3>Bell Drops</h3>
+            <p>Articulated mountain filigree cascading gently with pear diamonds and midnight Nainital onyx drops.</p>
+            <span class="kumaon-card__link">Shop Jhumkas →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         LA BOUTIQUE — Interactive Luxury Storefront Catalog
+         ========================================================= -->
+    <section class="section boutique" id="boutique">
+      <div class="container">
+        <div class="section-head section-head--row reveal-3d">
+          <div>
+            <p class="eyebrow">La Boutique</p>
+            <h2 class="section-title bubble-3d bubble-obsidian" data-scroll-bubble>
+              Curated <span class="bubble-gold">Creations</span>
+            </h2>
+          </div>
+
+          <div class="boutique-controls">
+            <div class="currency-wrap">
+              <label for="currencySelect" class="sr-only">Currency</label>
+              <select id="currencySelect" class="select-luxury" aria-label="Select currency">
+                <option value="INR">INR ₹</option><option value="USD">USD $</option><option value="EUR">EUR €</option><option value="GBP">GBP £</option>
+              </select>
+            </div>
+
+            <div class="sort-wrap">
+              <label for="sortSelect" class="sr-only">Sort creations</label>
+              <select id="sortSelect" class="select-luxury" aria-label="Sort creations">
+                <option value="featured">Sort: Featured</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="newest">Sort: New Arrivals</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category Filter Pills -->
+        <div class="filter-bar" id="filterBar" role="tablist" aria-label="Filter creations by category">
+          <button class="filter-pill active" data-filter="All" role="tab" aria-selected="true">All Creations</button>
+          <button class="filter-pill" data-filter="High Jewellery" role="tab" aria-selected="false">High Jewellery</button>
+          <button class="filter-pill" data-filter="Rings" role="tab" aria-selected="false">Rings</button>
+          <button class="filter-pill" data-filter="Necklaces" role="tab" aria-selected="false">Necklaces</button>
+          <button class="filter-pill" data-filter="Bracelets" role="tab" aria-selected="false">Bracelets</button>
+          <button class="filter-pill" data-filter="Earrings" role="tab" aria-selected="false">Earrings</button>
+          <button class="filter-pill" data-filter="Timepieces" role="tab" aria-selected="false">Timepieces</button>
+          <button class="filter-pill" data-filter="Brooches" role="tab" aria-selected="false">Brooches</button>
+        </div>
+
+        <div class="boutique-meta-row">
+          <p class="results-meta" id="resultsMeta">Showing 4 featured creations</p>
+          <div class="view-toggle" role="group" aria-label="Grid layout toggle">
+            <button type="button" class="view-toggle__btn active" data-view-mode="grid" aria-pressed="true" title="Grid View">
+              <svg viewBox="0 0 16 16" fill="currentColor"><rect x="1" y="1" width="6" height="6" rx="1"/><rect x="9" y="1" width="6" height="6" rx="1"/><rect x="1" y="9" width="6" height="6" rx="1"/><rect x="9" y="9" width="6" height="6" rx="1"/></svg>
+              <span>Grid</span>
+            </button>
+            <button type="button" class="view-toggle__btn" data-view-mode="editorial" aria-pressed="false" title="Editorial View">
+              <svg viewBox="0 0 16 16" fill="currentColor"><rect x="1" y="1" width="14" height="6" rx="1"/><rect x="1" y="9" width="14" height="6" rx="1"/></svg>
+              <span>Editorial</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Product Grid rendered via JS (Featured 4 on Home) -->
+        <div class="product-grid" id="productGrid" data-limit="4"></div>
+
+        <div class="featured-cta-row">
+          <a href="collections.html" class="btn-pill btn-pill--obsidian">
+            View All 12 Creations →
+          </a>
+        </div>
+
+        <div class="assurance-strip reveal-3d">
+          <div class="assurance-item">
+            <span class="assurance-icon" aria-hidden="true">✦</span>
+            <div><strong>BIS Hallmarked 22k</strong><span>Certified solid gold purity</span></div>
+          </div>
+          <div class="assurance-item">
+            <span class="assurance-icon" aria-hidden="true">◈</span>
+            <div><strong>Natural Diamonds</strong><span>Ethical &amp; hand-selected</span></div>
+          </div>
+          <div class="assurance-item">
+            <span class="assurance-icon" aria-hidden="true">⬡</span>
+            <div><strong>Insured Delivery</strong><span>White-glove across India</span></div>
+          </div>
+          <div class="assurance-item">
+            <span class="assurance-icon" aria-hidden="true">❖</span>
+            <div><strong>Lifetime Care</strong><span>Complimentary polish &amp; spa</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         THE ATELIER — Dark Obsidian Contrast Editorial Split
+         ========================================================= -->
+    <section class="section atelier" id="atelier">
+      <div class="container">
+        <div class="atelier-grid">
+          <div class="atelier-media reveal-3d" id="atelierMedia">
+            <div class="atelier-frame">
+              <img
+                src="images/atelier-craftsmanship.jpg"
+                alt="Master Dehradunian jeweler setting a brilliant diamond into an 22k yellow gold ring with brass tweezers"
+                loading="lazy"
+              />
+            </div>
+            <div class="atelier-stamp" aria-hidden="true">
+              <span class="bubble-mini">1924</span>
+              <small>Old Dehradun</small>
+            </div>
+          </div>
+
+          <div class="atelier-copy reveal-3d">
+            <p class="eyebrow eyebrow--gold">Savoir-Faire</p>
+            <h2 class="section-title bubble-3d bubble-gold" data-scroll-bubble>
+              Crafted By<br /><span class="bubble-cream">Master Hands</span>
+            </h2>
+            <p class="atelier-text">
+              Inside our sunlit Dehradun workshop, forty master goldsmiths, lapidaries, and pavé setters devote hundreds of hours to a single creation. Each curve is hand-burnished to a mirror glow before every ethically sourced diamond is inspected under 20× magnification.
+            </p>
+
+            <div class="stats-grid">
+              <div class="stat-item">
+                <strong class="bubble-stat" data-count="102">0</strong>
+                <span>Years of Himalayan Heritage</span>
+              </div>
+              <div class="stat-item">
+                <strong class="bubble-stat" data-count="380">0</strong>
+                <span>Hours Per High Jewellery Piece</span>
+              </div>
+              <div class="stat-item">
+                <strong class="bubble-stat" data-count="100">0</strong>
+                <span>% Recycled 22k Solid Gold</span>
+              </div>
+              <div class="stat-item">
+                <strong class="bubble-stat" data-count="14">0</strong>
+                <span>Global Private Salons</span>
+              </div>
+            </div>
+
+            <button class="btn-pill btn-pill--gold" data-open-appointment="true">
+              Request Atelier Tour →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         HERITAGE TIMELINE — 3D Stacked Scroll Cards
+         ========================================================= -->
+    <section class="section heritage" id="heritage">
+      <div class="container">
+        <div class="section-head reveal-3d">
+          <p class="eyebrow">A Century in Gold</p>
+          <h2 class="section-title bubble-3d bubble-obsidian" data-scroll-bubble>
+            Maison <span class="bubble-gold">Legacy</span>
+          </h2>
+        </div>
+
+        <div class="timeline-3d" id="timeline3d">
+          <article class="timeline-card" data-index="0">
+            <span class="timeline-year bubble-year">1924</span>
+            <div class="timeline-body">
+              <h3>First Sunar Atelier in Dehradun</h3>
+              <p>Master goldsmith Govind Bisht opens a cream-stone studio uniting Garhwali embossed 22k gold with dark Himalayan slate onyx.</p>
+            </div>
+          </article>
+
+          <article class="timeline-card" data-index="1">
+            <span class="timeline-year bubble-year">1958</span>
+            <div class="timeline-body">
+              <h3>Birth of the Shikhar Collar</h3>
+              <p>Commissioned for a Tehri royal wedding, our sculpted dome-gold collar defines the signature Nanda heirloom silhouette.</p>
+            </div>
+          </article>
+
+          <article class="timeline-card" data-index="2">
+            <span class="timeline-year bubble-year">1992</span>
+            <div class="timeline-body">
+              <h3>The Mussoorie Ridge Timepiece</h3>
+              <p>Heritage hill elegance uniting Roman numerals, sapphire cabochon crowns, and warm cream guilloché dials.</p>
+            </div>
+          </article>
+
+          <article class="timeline-card" data-index="3">
+            <span class="timeline-year bubble-year">2026</span>
+            <div class="timeline-body">
+              <h3>Nanda Himalayan Couture</h3>
+              <p>100% traceable recycled 22k Gold meets bold sculptural bubble forms crafted for modern collectors worldwide.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         FLAGSHIP SALONS — Architectural Showcase & Booking
+         ========================================================= -->
+    <section class="section salons" id="salons">
+      <div class="container">
+        <div class="salon-showcase reveal-3d">
+          <figure class="salon-visual">
+            <img
+              src="images/boutique-flagship.jpg"
+              alt="Nanda flagship Dehradunian high-jewellery salon with cream travertine walls, arched brass vitrines, and black-and-cream herringbone marble floors"
+              loading="lazy"
+            />
+          </figure>
+
+          <div class="salon-panel">
+            <p class="eyebrow">Private Hospitality</p>
+            <h2 class="bubble-3d bubble-obsidian salon-title">
+              Visit Our <span class="bubble-gold">Salons</span>
+            </h2>
+            <p class="salon-desc">
+              Experience private high jewellery fittings over champagne in cream limestone suites designed for unhurried discovery.
+            </p>
+
+            <div class="salon-tabs" id="salonTabs" role="tablist">
+              <button class="salon-tab active" data-salon="dehradun" role="tab">Dehradun</button>
+              <button class="salon-tab" data-salon="almora" role="tab">Almora</button>
+              <button class="salon-tab" data-salon="shimla" role="tab">Shimla</button>
+              <button class="salon-tab" data-salon="delhi" role="tab">New Delhi</button>
+            </div>
+
+            <div class="salon-details" id="salonDetails">
+              <strong id="salonName">Rajpur Road, Dehradun</strong>
+              <p id="salonAddress">48 Rajpur Road, Jakhan, Dehradun 248001, Uttarakhand</p>
+              <p id="salonHours" class="eyebrow-sm">Mon – Sun · 10:30 – 20:00 · +91 135 555 0124</p>
+            </div>
+
+            <button class="btn-pill btn-pill--obsidian" data-open-appointment="true">
+              Reserve Private Suite →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         NEWSLETTER — Minimalist Cream & Gold Ribbon
+         ========================================================= -->
+    <section class="newsletter">
+      <div class="container newsletter__inner">
+        <div>
+          <p class="eyebrow">The Maison Dispatch</p>
+          <h2 class="bubble-3d bubble-obsidian newsletter__title">
+            Private <span class="bubble-gold">Previews</span>
+          </h2>
+          <p class="newsletter__copy">
+            Receive invitations to salon unveilings, archival editions, and seasonal haute joaillerie lookbooks.
+          </p>
+        </div>
+
+        <form class="newsletter-form" id="newsletterForm">
+          <label for="newsletterEmail" class="sr-only">Email address</label>
+          <input
+            type="email"
+            id="newsletterEmail"
+            placeholder="Your email address"
+            required
+            autocomplete="email"
+          />
+          <button type="submit" class="btn-pill btn-pill--obsidian">Subscribe</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER — Sculptural Oversized Bubble Wordmark
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="bubble-mini bubble-gold">Nanda</span>
+          <p>
+            Sculptural Himalayan Pahadi haute joaillerie crafted exclusively in 22k yellow gold, black onyx, and ethically sourced diamonds.
+          </p>
+          <p class="demo-note">
+            Frontend showcase demo · No live payments or backend processing.
+          </p>
+        </div>
+
+        <div>
+          <h4>Maison</h4>
+          <ul>
+            <li><a href="atelier.html">Savoir-Faire</a></li>
+            <li><a href="atelier.html#heritage">Heritage 1924</a></li>
+            <li><a href="salons.html">Flagship Salons</a></li>
+            <li><a href="high-jewellery.html">High Jewellery</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Collections</h4>
+          <ul>
+            <li><a href="collections.html?category=Rings" data-footer-filter="Rings">Rings</a></li>
+            <li><a href="collections.html?category=Necklaces" data-footer-filter="Necklaces">Necklaces</a></li>
+            <li><a href="collections.html?category=Bracelets" data-footer-filter="Bracelets">Bracelets</a></li>
+            <li><a href="collections.html?category=Timepieces" data-footer-filter="Timepieces">Timepieces</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Client Care</h4>
+          <ul>
+            <li><button class="footer-link-btn" data-open-appointment="true">Book Appointment</button></li>
+            <li><a href="salons.html">Complimentary Cleaning</a></li>
+            <li><a href="collections.html">Sizing &amp; Engraving</a></li>
+            <li><a href="collections.html">Insured Delivery</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-wordmark" aria-hidden="true">
+        <span class="bubble-3d bubble-gold">Nanda</span>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Nanda Himalayas. All rights reserved.</span>
+        <span>Cream · Slate Black · 22k Gold</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       OVERLAYS: Search, Quick View, Wishlist, Bag, Appointment
+       ========================================================= -->
+
+  <!-- Search Overlay -->
+  <div class="overlay" id="searchOverlay" aria-hidden="true" role="dialog" aria-label="Search Nanda">
+    <div class="overlay__backdrop" data-close-overlay="searchOverlay"></div>
+    <div class="search-modal">
+      <div class="search-modal__bar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <circle cx="11" cy="11" r="7" />
+          <path d="m20 20-3.8-3.8" stroke-linecap="round" />
+        </svg>
+        <input
+          type="search"
+          id="searchInput"
+          placeholder="Search rings, onyx, collars, timepieces..."
+          autocomplete="off"
+        />
+        <button class="close-btn" data-close-overlay="searchOverlay" aria-label="Close search">&times;</button>
+      </div>
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <!-- Product Quick View Modal -->
+  <div class="overlay" id="quickViewOverlay" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Creation details">
+    <div class="overlay__backdrop" data-close-overlay="quickViewOverlay"></div>
+    <div class="qv-modal" id="quickViewContent"></div>
+  </div>
+
+  <!-- Wishlist Drawer -->
+  <aside class="drawer" id="wishlistDrawer" aria-hidden="true" aria-label="Saved wishlist">
+    <div class="drawer__backdrop" data-close-drawer="wishlistDrawer"></div>
+    <div class="drawer__panel">
+      <div class="drawer__head">
+        <div>
+          <span class="eyebrow-sm">Saved Pieces</span>
+          <h3 class="bubble-card-title">Wishlist</h3>
+        </div>
+        <button class="close-btn" data-close-drawer="wishlistDrawer" aria-label="Close wishlist">&times;</button>
+      </div>
+      <div class="drawer__body" id="wishlistBody"></div>
+    </div>
+  </aside>
+
+  <!-- Shopping Bag Drawer -->
+  <aside class="drawer" id="bagDrawer" aria-hidden="true" aria-label="Shopping bag">
+    <div class="drawer__backdrop" data-close-drawer="bagDrawer"></div>
+    <div class="drawer__panel">
+      <div class="drawer__head">
+        <div>
+          <span class="eyebrow-sm">Your Selection</span>
+          <h3 class="bubble-card-title">Shopping Bag</h3>
+        </div>
+        <button class="close-btn" data-close-drawer="bagDrawer" aria-label="Close shopping bag">&times;</button>
+      </div>
+      <div class="drawer__body" id="bagBody"></div>
+      <div class="drawer__foot" id="bagFoot"></div>
+    </div>
+  </aside>
+
+  <!-- Private Appointment Modal -->
+  <div class="overlay" id="appointmentOverlay" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Book a private salon viewing">
+    <div class="overlay__backdrop" data-close-overlay="appointmentOverlay"></div>
+    <div class="appt-modal">
+      <button class="close-btn modal-close-abs" data-close-overlay="appointmentOverlay" aria-label="Close appointment form">&times;</button>
+      <div id="appointmentFormWrap">
+        <p class="eyebrow">Private Hospitality</p>
+        <h3 class="bubble-3d bubble-obsidian appt-title">
+          Salon <span class="bubble-gold">Appointment</span>
+        </h3>
+        <p class="appt-sub">
+          Reserve a confidential one-to-one presentation with a Nanda ambassador.
+        </p>
+
+        <form id="appointmentForm" class="appt-form">
+          <div class="form-row">
+            <label>
+              <span>Full Name</span>
+              <input type="text" id="apptName" required placeholder="Kavita Joshi" />
+            </label>
+            <label>
+              <span>Email Address</span>
+              <input type="email" id="apptEmail" required placeholder="kavita@domain.com" />
+            </label>
+          </div>
+          <div class="form-row">
+            <label>
+              <span>Flagship Salon</span>
+              <select id="apptSalon">
+                <option value="Dehradun — Rajpur Road">Dehradun — Rajpur Road</option>
+                <option value="Almora — Mall Road">Almora — Mall Road</option>
+                <option value="Shimla — The Ridge">Shimla — The Ridge</option>
+                <option value="New Delhi — The Chanakya">New Delhi — The Chanakya</option>
+              </select>
+            </label>
+            <label>
+              <span>Preferred Date</span>
+              <input type="date" id="apptDate" required />
+            </label>
+          </div>
+          <label>
+            <span>Creation of Interest (Optional)</span>
+            <input type="text" id="apptNote" placeholder="e.g. Nanda Chandrakala Haar, Dome Solitaire Ring" />
+          </label>
+
+          <button type="submit" class="btn-pill btn-pill--obsidian btn-block">
+            Confirm Invitation Request
+          </button>
+          <p class="demo-inline-note">Frontend preview only — confirmation is simulated locally.</p>
+        </form>
+      </div>
+      <div id="appointmentConfirmation" class="appt-confirm" hidden></div>
+    </div>
+  </div>
+
+  <!-- Smooth Back-to-Top Pill -->
+  <button class="back-to-top" id="backToTopBtn" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+      <path d="M12 19V5m0 0-6 6m6-6 6 6" stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+  </button>
+
+  <!-- Mobile App-Style Floating Glass Bottom Navigation -->
+  <nav class="mobile-dock" aria-label="Mobile quick navigation">
+    <a href="index.html" class="mobile-dock__item is-active" data-dock-link="top" data-dock-page="index.html">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+        <path d="M4 11.2 12 4l8 7.2V20a1 1 0 0 1-1 1h-4.5v-5.5h-5V21H5a1 1 0 0 1-1-1v-8.8Z" stroke-linejoin="round" />
+      </svg>
+      <span>Maison</span>
+    </a>
+    <a href="high-jewellery.html" class="mobile-dock__item" data-dock-link="radiance" data-dock-page="high-jewellery.html">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+        <rect x="4" y="4" width="6.5" height="6.5" rx="1.5" />
+        <rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5" />
+        <rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5" />
+        <rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5" />
+      </svg>
+      <span>Icons</span>
+    </a>
+    <a href="collections.html" class="mobile-dock__item" data-dock-link="boutique" data-dock-page="collections.html">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+        <path d="M6 7h12l-1.5 12h-9L6 7Z" stroke-linejoin="round" />
+        <path d="M9.5 7V5.5a2.5 2.5 0 0 1 5 0V7" stroke-linecap="round" />
+      </svg>
+      <span>Shop</span>
+    </a>
+    <button class="mobile-dock__item" id="dockSearchBtn" aria-label="Search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+        <circle cx="11" cy="11" r="6.5" />
+        <path d="m19.5 19.5-3.8-3.8" stroke-linecap="round" />
+      </svg>
+      <span>Search</span>
+    </button>
+    <button class="mobile-dock__item mobile-dock__bag" id="dockBagBtn" aria-label="Shopping Bag">
+      <span class="mobile-dock__icon-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+          <path d="M5 8h14l-1.2 12H6.2L5 8Z" stroke-linejoin="round" />
+          <path d="M8.5 8V6a3.5 3.5 0 0 1 7 0v2" stroke-linecap="round" />
+        </svg>
+        <span class="badge-count" id="dockBagCount">0</span>
+      </span>
+      <span>Bag</span>
+    </button>
+  </nav>
+
+  <!-- Toast Stack -->
+  <div class="toast-stack" id="toastStack" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
